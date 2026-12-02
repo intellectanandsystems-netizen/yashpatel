@@ -3,12 +3,12 @@ import kotlin.math.sqrt
 fun main(){
     println("Enter No  ")
     //wrapper class
-    val n:Int= Integer.valueOf(readLine());
+    val n:Int= Integer.valueOf(readln());
     println("1 Square  ")
     println("2 Cube  ")
     println("3 Root  ")
     println("Enter your choice  ")
-    val ch:Int= Integer.valueOf(readLine());
+    val ch:Int= Integer.valueOf(readln());
     when(ch) {
         1 ->{
             var ans=n*n

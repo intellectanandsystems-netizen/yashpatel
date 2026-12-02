@@ -1,7 +1,7 @@
 fun main(){
     println("Enter Nos  (1-5)")
     //var y:Float= readLine()!!.toFloat();
-    val x:Int= Integer.valueOf(readLine());
+    val x:Int= Integer.valueOf(readln());
     var numberProvided = when(x) {
         1 -> "One"
 
