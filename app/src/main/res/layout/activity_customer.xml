@@ -5,7 +5,7 @@
     android:id="@+id/customer_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F7FA"
+    android:background="#16002E"
     tools:context=".CustomerActivity">
 
     <com.google.android.material.appbar.MaterialToolbar
@@ -15,7 +15,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:title="IntellectComputers Customers"
+        app:title="Medical Equipment Rental App"
         app:titleTextColor="@color/white" />
 
     <com.google.android.material.card.MaterialCardView
